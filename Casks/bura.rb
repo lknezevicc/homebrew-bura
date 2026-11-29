@@ -1,6 +1,6 @@
 cask "bura" do
-  version "0.1.2"
-  sha256 "5b0cba757b9aa97d92ea592626321f75b52410790074d831e889711fbfd9c4bc"
+  version "0.2.0"
+  sha256 "dce8cb99099ab5717e3fd655255bcfa0fdfd0b1ceff500f93988a3c7c2c46828"
 
   url "https://github.com/lknezevicc/homebrew-bura/releases/download/v#{version}/Bura-#{version}.dmg"
   name "Bura"
