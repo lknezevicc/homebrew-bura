@@ -1,6 +1,6 @@
 cask "bura" do
-  version "0.3.0"
-  sha256 "c55e709fa47be08930e61005765a5912fb1abb17dce931a0b6b154fd44cbf8e7"
+  version "0.4.0"
+  sha256 "99ff4cc0f851417b5be9d32067c38628dbdd957c5e59449b9b9d7ee83b5b8847"
 
   url "https://github.com/lknezevicc/homebrew-bura/releases/download/v#{version}/Bura-#{version}.dmg"
   name "Bura"
@@ -13,7 +13,7 @@ cask "bura" do
   end
 
   auto_updates true
-  depends_on macos: :tahoe
+  depends_on macos: ">= :sonoma"
 
   app "Bura.app"
 
